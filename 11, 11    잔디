@@ -1,0 +1,28 @@
+////void main() {
+  //`'
+
+//}
+
+class Animal {
+  String name;
+
+  Animal(this.name);
+
+  void makeSound() {
+    print('$name이(가) 소리를 냄.');
+  }
+}
+
+class Dog extends Animal {
+  Dog(String name) : super(name);
+
+  void bark() {
+    print('$name이(가) 멍멍 짖음.');
+  }
+}
+
+void main() {
+  var myDog = Dog('초코');
+  myDog.makeSound();
+  myDog.bark();
+}
